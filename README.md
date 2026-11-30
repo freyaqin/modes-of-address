@@ -1,32 +1,23 @@
 # Modes of Address
 
-An initial fashion-exhibition website wireframe for FSAD 6451.
+Fashion exhibition for FSAD 6451, Cornell University, Fall 2026.
 
-## Features
+Live website: https://freyaqin.github.io/modes-of-address/
 
-- Exhibition overview with an interactive design sketch → muslin toile → final garment study
-- Intent, Construction, and Wear theme pages
-- Searchable, filterable object inventory and object detail pages
-- Student roles on the About page
-- Responsive layouts and placeholder content throughout
+## Content
+
+13 garment-story pages cover 16 garment records, organized under Intention, Making, and Wear. Shared labels remain on a single page with individual tombstones. The About page credits 12 students. Photographs remain placeholders.
+
+Source content: the Label and Tombstone Tracker PDF exports, FSAD6451_LABELS_V1_11_19.pdf, and FSAD_6451_Final_Project.pdf. The detailed role slides inform concise student descriptions. Blank catalogue fields remain pending; the crochet dress summary is adapted from tracker notes. Unfinished editorial prompts are excluded.
 
 ## Run locally
 
-No installation or build step is required.
+No build or installation required. Run `python3 -m http.server 8765`, then open http://localhost:8765.
 
-```sh
-python3 -m http.server 8765
-```
+- `content.js`: introduction, themes, garment records, labels, student roles
+- `app.js`: navigation, rendering, filters, and interaction
+- `style.css`: layout and typography
+- `index.html`: page shell
 
-Open http://localhost:8765 in your browser. You can also open `index.html` directly.
+GitHub Pages deploys the root of `main`.
 
-## Edit
-
-- `index.html`: document shell and navigation
-- `style.css`: typography, palette, and responsive layout
-- `app.js`: placeholder data, page rendering, and interactions
-
-The live private Site is https://modes-of-address-fsad6451.chattyanchor2.chatgpt.site.
-This repository contains a standalone copy of the website. The original local project retains its Sites hosting configuration.
-
-All object descriptions, student names, and garment illustrations are placeholders, not collection records.
