@@ -10,9 +10,15 @@ function imagePlaceholder(o, item) {
  const count = item ? 1 : o.items.length;
  return `<div class="card-image object-placeholder" role="img" aria-label="Photograph forthcoming: ${esc(item?.title || o.title)}"><span class="placeholder-mark" aria-hidden="true">${count > 1 ? '◇ ◇' : '◇'}</span><span class="placeholder-id">${esc(item?.id || idsFor(o))}</span><span class="placeholder-label">${count > 1 ? count+' garment photographs' : 'Garment photograph'} forthcoming</span></div>`;
 }
+const photosFor = o => [...o.items.flatMap(i => window.OBJECT_PHOTOS?.[i.id] || []), ...(o.id === 'corset-crinoline-and-dress' ? window.OBJECT_PHOTOS?.['2002.39.003ab'] || [] : [])];
+function objectGallery(o) {
+ const photos=photosFor(o);
+ if(!photos.length)return o.items.map(i=>`<figure>${imagePlaceholder(o,i)}<figcaption>${esc(i.title)}</figcaption></figure>`).join('');
+ return `<div class="gallery"><figure><a id="full-photo" href="${esc(photos[0].src)}" target="_blank" rel="noopener"><img id="gallery-photo" src="${esc(photos[0].src)}" alt="${esc(photos[0].alt)}"></a><figcaption id="photo-caption">Photograph 1 of ${photos.length} · Select the image to view full size</figcaption></figure><div class="photo-thumbs" aria-label="Garment photographs">${photos.map((p,i)=>`<button type="button" data-photo="${i}" aria-label="View ${esc(p.alt)}" aria-pressed="${i===0}"><img src="${esc(p.src)}" alt="" loading="lazy"></button>`).join('')}</div></div>`;
+}
 function card(o) {
  const makers = [...new Set(o.items.map(i=>i.maker).filter(Boolean))].join(' / ');
- return `<a class="card" href="${objectLink(o)}">${imagePlaceholder(o)}<p class="eyebrow">${esc(themeFor(o.theme).name)}${o.items.length > 1 ? ' · Shared label' : ''}</p><h3>${esc(o.title)}<span aria-hidden="true">↗</span></h3><p>${esc(makers || idsFor(o))}</p></a>`;
+ return `<a class="card" href="${objectLink(o)}">${photosFor(o).length ? `<div class="card-image"><img class="object-photo" src="${esc(photosFor(o)[0].src)}" alt="${esc(o.title)}" loading="lazy"></div>` : imagePlaceholder(o)}<p class="eyebrow">${esc(themeFor(o.theme).name)}${o.items.length > 1 ? ' · Shared label' : ''}</p><h3>${esc(o.title)}<span aria-hidden="true">↗</span></h3><p>${esc(makers || idsFor(o))}</p></a>`;
 }
 function themeCards() {
  return themes.map((t,i)=>`<a class="card" href="#/themes/${t.id}"><div class="card-image">${drawing(i,'theme'+i)}<span class="placeholder-label">Illustrative study</span></div><p class="eyebrow">Case 0${i+1} · ${objects.filter(o=>o.theme===t.id).length} garment stories</p><h3>${t.name}<span aria-hidden="true">↗</span></h3><p>${t.subtitle}</p></a>`).join('');
@@ -51,7 +57,15 @@ function objectPage(id) {
  const o=objects.find(o=>o.id===id||o.items.some(i=>i.id===id));
  if(!o){main.innerHTML='<section class="section"><h1>Garment not found</h1><a class="text-link" href="#/objects">Explore all objects →</a></section>';return 'Garment not found'}
  const t=themeFor(o.theme), index=objects.indexOf(o);
- main.innerHTML=`<section class="page-title object-heading"><a class="back" href="#/themes/${o.theme}">← ${t.name}: ${t.subtitle}</a><p class="eyebrow">${t.name}${o.items.length>1?' / '+o.items.length+' garments · One shared label':''}</p><h1>${esc(o.title)}</h1></section><section class="detail"><div class="object-images">${o.items.map(i=>`<figure>${imagePlaceholder(o,i)}<figcaption>${esc(i.title)}${i.id?' · '+esc(i.id):''}</figcaption></figure>`).join('')}</div><div class="object-copy"><div class="prose label-copy">${paragraphs(o.label)}</div><p class="label-credit">${o.adapted?'Object research':'Label'}: ${esc(o.author)}</p>${o.note?`<p class="catalogue-note">${esc(o.note)}</p>`:''}<div class="tombstones">${o.items.map(tombstone).join('')}</div></div></section><div class="object-pager"><a href="${objectLink(objects[(index+objects.length-1)%objects.length])}">← Previous story</a><a href="#/objects">All objects</a><a href="${objectLink(objects[(index+1)%objects.length])}">Next story →</a></div><section class="section"><div class="section-head"><h2>More in ${t.name.toLowerCase()}</h2></div><div class="grid">${objects.filter(x=>x.theme===o.theme&&x.id!==o.id).slice(0,3).map(card).join('')}</div></section>`;
+ main.innerHTML=`<section class="page-title object-heading"><a class="back" href="#/themes/${o.theme}">← ${t.name}: ${t.subtitle}</a><p class="eyebrow">${t.name}${o.items.length>1?' / '+o.items.length+' garments · One shared label':''}</p><h1>${esc(o.title)}</h1></section><section class="detail"><div class="object-images">${objectGallery(o)}</div><div class="object-copy"><div class="prose label-copy">${paragraphs(o.label)}</div><p class="label-credit">${o.adapted?'Object research':'Label'}: ${esc(o.author)}</p>${o.note?`<p class="catalogue-note">${esc(o.note)}</p>`:''}<div class="tombstones">${o.items.map(tombstone).join('')}</div></div></section><div class="object-pager"><a href="${objectLink(objects[(index+objects.length-1)%objects.length])}">← Previous story</a><a href="#/objects">All objects</a><a href="${objectLink(objects[(index+1)%objects.length])}">Next story →</a></div><section class="section"><div class="section-head"><h2>More in ${t.name.toLowerCase()}</h2></div><div class="grid">${objects.filter(x=>x.theme===o.theme&&x.id!==o.id).slice(0,3).map(card).join('')}</div></section>`;
+ const photos=photosFor(o);
+ document.querySelectorAll('[data-photo]').forEach(button=>button.onclick=()=>{
+  const index=Number(button.dataset.photo), photo=photos[index];
+  const image=document.querySelector('#gallery-photo');image.src=photo.src;image.alt=photo.alt;
+  document.querySelector('#full-photo').href=photo.src;
+  document.querySelector('#photo-caption').textContent=`Photograph ${index+1} of ${photos.length} · Select the image to view full size`;
+  document.querySelectorAll('[data-photo]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ });
  return o.title;
 }
 function about() {
