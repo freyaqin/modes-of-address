@@ -5,6 +5,18 @@ window.OBJECT_PHOTOS = {
       "alt": "Garment 1995.01.006, photograph 1"
     },
     {
+      "src": "photos/1995.01.006-05.jpg",
+      "alt": "Garment 1995.01.006, photograph 5"
+    },
+    {
+      "src": "photos/1995.01.006-04.jpg",
+      "alt": "Garment 1995.01.006, photograph 4"
+    },
+    {
+      "src": "photos/1995.01.006-08.jpg",
+      "alt": "Garment 1995.01.006, photograph 8"
+    },
+    {
       "src": "photos/1995.01.006-02.jpg",
       "alt": "Garment 1995.01.006, photograph 2"
     },
@@ -13,24 +25,12 @@ window.OBJECT_PHOTOS = {
       "alt": "Garment 1995.01.006, photograph 3"
     },
     {
-      "src": "photos/1995.01.006-04.jpg",
-      "alt": "Garment 1995.01.006, photograph 4"
-    },
-    {
-      "src": "photos/1995.01.006-05.jpg",
-      "alt": "Garment 1995.01.006, photograph 5"
-    },
-    {
       "src": "photos/1995.01.006-06.jpg",
       "alt": "Garment 1995.01.006, photograph 6"
     },
     {
       "src": "photos/1995.01.006-07.jpg",
       "alt": "Garment 1995.01.006, photograph 7"
-    },
-    {
-      "src": "photos/1995.01.006-08.jpg",
-      "alt": "Garment 1995.01.006, photograph 8"
     },
     {
       "src": "photos/1995.01.006-09.jpg",
@@ -55,12 +55,20 @@ window.OBJECT_PHOTOS = {
       "alt": "Garment 2002.39.003ab, photograph 1"
     },
     {
-      "src": "photos/2002.39.003ab-02.jpg",
-      "alt": "Garment 2002.39.003ab, photograph 2"
+      "src": "photos/2002.39.003ab-06.jpg",
+      "alt": "Garment 2002.39.003ab, photograph 6"
     },
     {
       "src": "photos/2002.39.003ab-03.jpg",
       "alt": "Garment 2002.39.003ab, photograph 3"
+    },
+    {
+      "src": "photos/2002.39.003ab-08.jpg",
+      "alt": "Garment 2002.39.003ab, photograph 8"
+    },
+    {
+      "src": "photos/2002.39.003ab-02.jpg",
+      "alt": "Garment 2002.39.003ab, photograph 2"
     },
     {
       "src": "photos/2002.39.003ab-04.jpg",
@@ -71,16 +79,8 @@ window.OBJECT_PHOTOS = {
       "alt": "Garment 2002.39.003ab, photograph 5"
     },
     {
-      "src": "photos/2002.39.003ab-06.jpg",
-      "alt": "Garment 2002.39.003ab, photograph 6"
-    },
-    {
       "src": "photos/2002.39.003ab-07.jpg",
       "alt": "Garment 2002.39.003ab, photograph 7"
-    },
-    {
-      "src": "photos/2002.39.003ab-08.jpg",
-      "alt": "Garment 2002.39.003ab, photograph 8"
     },
     {
       "src": "photos/2002.39.003ab-09.jpg",
@@ -101,20 +101,20 @@ window.OBJECT_PHOTOS = {
       "alt": "Garment 2007.03.027, photograph 1"
     },
     {
-      "src": "photos/2007.03.027-02.jpg",
-      "alt": "Garment 2007.03.027, photograph 2"
-    },
-    {
       "src": "photos/2007.03.027-03.jpg",
       "alt": "Garment 2007.03.027, photograph 3"
     },
     {
-      "src": "photos/2007.03.027-04.jpg",
-      "alt": "Garment 2007.03.027, photograph 4"
+      "src": "photos/2007.03.027-02.jpg",
+      "alt": "Garment 2007.03.027, photograph 2"
     },
     {
       "src": "photos/2007.03.027-05.jpg",
       "alt": "Garment 2007.03.027, photograph 5"
+    },
+    {
+      "src": "photos/2007.03.027-04.jpg",
+      "alt": "Garment 2007.03.027, photograph 4"
     },
     {
       "src": "photos/2007.03.027-06.jpg",
@@ -139,38 +139,38 @@ window.OBJECT_PHOTOS = {
       "alt": "Garment 2007.20.001, photograph 1"
     },
     {
-      "src": "photos/2007.20.001-02.jpg",
-      "alt": "Garment 2007.20.001, photograph 2"
-    },
-    {
       "src": "photos/2007.20.001-03.jpg",
       "alt": "Garment 2007.20.001, photograph 3"
+    },
+    {
+      "src": "photos/2007.20.001-02.jpg",
+      "alt": "Garment 2007.20.001, photograph 2"
     }
   ],
   "2020.01.053": [
     {
-      "src": "photos/2020.01.053-01.jpg",
-      "alt": "Garment 2020.01.053, photograph 1"
-    },
-    {
-      "src": "photos/2020.01.053-02.jpg",
-      "alt": "Garment 2020.01.053, photograph 2"
-    },
-    {
-      "src": "photos/2020.01.053-03.jpg",
-      "alt": "Garment 2020.01.053, photograph 3"
+      "src": "photos/2020.01.053-05.jpg",
+      "alt": "Garment 2020.01.053, photograph 5"
     },
     {
       "src": "photos/2020.01.053-04.jpg",
       "alt": "Garment 2020.01.053, photograph 4"
     },
     {
-      "src": "photos/2020.01.053-05.jpg",
-      "alt": "Garment 2020.01.053, photograph 5"
+      "src": "photos/2020.01.053-02.jpg",
+      "alt": "Garment 2020.01.053, photograph 2"
     },
     {
       "src": "photos/2020.01.053-06.jpg",
       "alt": "Garment 2020.01.053, photograph 6"
+    },
+    {
+      "src": "photos/2020.01.053-01.jpg",
+      "alt": "Garment 2020.01.053, photograph 1"
+    },
+    {
+      "src": "photos/2020.01.053-03.jpg",
+      "alt": "Garment 2020.01.053, photograph 3"
     }
   ],
   "2021.30.003": [
@@ -187,12 +187,12 @@ window.OBJECT_PHOTOS = {
       "alt": "Garment 2021.30.003, photograph 3"
     },
     {
-      "src": "photos/2021.30.003-04.jpg",
-      "alt": "Garment 2021.30.003, photograph 4"
-    },
-    {
       "src": "photos/2021.30.003-05.jpg",
       "alt": "Garment 2021.30.003, photograph 5"
+    },
+    {
+      "src": "photos/2021.30.003-04.jpg",
+      "alt": "Garment 2021.30.003, photograph 4"
     },
     {
       "src": "photos/2021.30.003-06.jpg",
@@ -205,12 +205,12 @@ window.OBJECT_PHOTOS = {
       "alt": "Garment 2022.22.001, photograph 1"
     },
     {
-      "src": "photos/2022.22.001-02.jpg",
-      "alt": "Garment 2022.22.001, photograph 2"
-    },
-    {
       "src": "photos/2022.22.001-03.jpg",
       "alt": "Garment 2022.22.001, photograph 3"
+    },
+    {
+      "src": "photos/2022.22.001-02.jpg",
+      "alt": "Garment 2022.22.001, photograph 2"
     },
     {
       "src": "photos/2022.22.001-04.jpg",
@@ -219,24 +219,24 @@ window.OBJECT_PHOTOS = {
   ],
   "2026.06.041": [
     {
-      "src": "photos/2026.06.041-01.jpg",
-      "alt": "Garment 2026.06.041, photograph 1"
-    },
-    {
       "src": "photos/2026.06.041-02.jpg",
       "alt": "Garment 2026.06.041, photograph 2"
+    },
+    {
+      "src": "photos/2026.06.041-01.jpg",
+      "alt": "Garment 2026.06.041, photograph 1"
     },
     {
       "src": "photos/2026.06.041-03.jpg",
       "alt": "Garment 2026.06.041, photograph 3"
     },
     {
-      "src": "photos/2026.06.041-04.jpg",
-      "alt": "Garment 2026.06.041, photograph 4"
-    },
-    {
       "src": "photos/2026.06.041-05.jpg",
       "alt": "Garment 2026.06.041, photograph 5"
+    },
+    {
+      "src": "photos/2026.06.041-04.jpg",
+      "alt": "Garment 2026.06.041, photograph 4"
     },
     {
       "src": "photos/2026.06.041-06.jpg",
@@ -249,12 +249,8 @@ window.OBJECT_PHOTOS = {
       "alt": "Garment 2026.06.131abc, photograph 1"
     },
     {
-      "src": "photos/2026.06.131abc-02.jpg",
-      "alt": "Garment 2026.06.131abc, photograph 2"
-    },
-    {
-      "src": "photos/2026.06.131abc-03.jpg",
-      "alt": "Garment 2026.06.131abc, photograph 3"
+      "src": "photos/2026.06.131abc-06.jpg",
+      "alt": "Garment 2026.06.131abc, photograph 6"
     },
     {
       "src": "photos/2026.06.131abc-04.jpg",
@@ -265,8 +261,12 @@ window.OBJECT_PHOTOS = {
       "alt": "Garment 2026.06.131abc, photograph 5"
     },
     {
-      "src": "photos/2026.06.131abc-06.jpg",
-      "alt": "Garment 2026.06.131abc, photograph 6"
+      "src": "photos/2026.06.131abc-03.jpg",
+      "alt": "Garment 2026.06.131abc, photograph 3"
+    },
+    {
+      "src": "photos/2026.06.131abc-02.jpg",
+      "alt": "Garment 2026.06.131abc, photograph 2"
     },
     {
       "src": "photos/2026.06.131abc-07.jpg",
@@ -275,38 +275,42 @@ window.OBJECT_PHOTOS = {
   ],
   "2026.06.153ab": [
     {
-      "src": "photos/2026.06.153ab-01.jpg",
-      "alt": "Garment 2026.06.153ab, photograph 1"
-    },
-    {
-      "src": "photos/2026.06.153ab-02.jpg",
-      "alt": "Garment 2026.06.153ab, photograph 2"
-    },
-    {
-      "src": "photos/2026.06.153ab-03.jpg",
-      "alt": "Garment 2026.06.153ab, photograph 3"
-    },
-    {
-      "src": "photos/2026.06.153ab-04.jpg",
-      "alt": "Garment 2026.06.153ab, photograph 4"
-    },
-    {
-      "src": "photos/2026.06.153ab-05.jpg",
-      "alt": "Garment 2026.06.153ab, photograph 5"
-    },
-    {
       "src": "photos/2026.06.153ab-06.jpg",
       "alt": "Garment 2026.06.153ab, photograph 6"
     },
     {
       "src": "photos/2026.06.153ab-07.jpg",
       "alt": "Garment 2026.06.153ab, photograph 7"
+    },
+    {
+      "src": "photos/2026.06.153ab-03.jpg",
+      "alt": "Garment 2026.06.153ab, photograph 3"
+    },
+    {
+      "src": "photos/2026.06.153ab-01.jpg",
+      "alt": "Garment 2026.06.153ab, photograph 1"
+    },
+    {
+      "src": "photos/2026.06.153ab-05.jpg",
+      "alt": "Garment 2026.06.153ab, photograph 5"
+    },
+    {
+      "src": "photos/2026.06.153ab-02.jpg",
+      "alt": "Garment 2026.06.153ab, photograph 2"
+    },
+    {
+      "src": "photos/2026.06.153ab-04.jpg",
+      "alt": "Garment 2026.06.153ab, photograph 4"
     }
   ],
   "2026.06.201": [
     {
-      "src": "photos/2026.06.201-01.jpg",
-      "alt": "Garment 2026.06.201, photograph 1"
+      "src": "photos/2026.06.201-04.jpg",
+      "alt": "Garment 2026.06.201, photograph 4"
+    },
+    {
+      "src": "photos/2026.06.201-05.jpg",
+      "alt": "Garment 2026.06.201, photograph 5"
     },
     {
       "src": "photos/2026.06.201-02.jpg",
@@ -317,20 +321,16 @@ window.OBJECT_PHOTOS = {
       "alt": "Garment 2026.06.201, photograph 3"
     },
     {
-      "src": "photos/2026.06.201-04.jpg",
-      "alt": "Garment 2026.06.201, photograph 4"
-    },
-    {
-      "src": "photos/2026.06.201-05.jpg",
-      "alt": "Garment 2026.06.201, photograph 5"
-    },
-    {
-      "src": "photos/2026.06.201-06.jpg",
-      "alt": "Garment 2026.06.201, photograph 6"
+      "src": "photos/2026.06.201-01.jpg",
+      "alt": "Garment 2026.06.201, photograph 1"
     },
     {
       "src": "photos/2026.06.201-07.jpg",
       "alt": "Garment 2026.06.201, photograph 7"
+    },
+    {
+      "src": "photos/2026.06.201-06.jpg",
+      "alt": "Garment 2026.06.201, photograph 6"
     }
   ],
   "2977": [
@@ -339,28 +339,28 @@ window.OBJECT_PHOTOS = {
       "alt": "Garment 2977, photograph 1"
     },
     {
-      "src": "photos/2977-02.jpg",
-      "alt": "Garment 2977, photograph 2"
+      "src": "photos/2977-05.jpg",
+      "alt": "Garment 2977, photograph 5"
     },
     {
       "src": "photos/2977-03.jpg",
       "alt": "Garment 2977, photograph 3"
     },
     {
+      "src": "photos/2977-07.jpg",
+      "alt": "Garment 2977, photograph 7"
+    },
+    {
+      "src": "photos/2977-02.jpg",
+      "alt": "Garment 2977, photograph 2"
+    },
+    {
       "src": "photos/2977-04.jpg",
       "alt": "Garment 2977, photograph 4"
     },
     {
-      "src": "photos/2977-05.jpg",
-      "alt": "Garment 2977, photograph 5"
-    },
-    {
       "src": "photos/2977-06.jpg",
       "alt": "Garment 2977, photograph 6"
-    },
-    {
-      "src": "photos/2977-07.jpg",
-      "alt": "Garment 2977, photograph 7"
     },
     {
       "src": "photos/2977-08.jpg",
@@ -379,6 +379,18 @@ window.OBJECT_PHOTOS = {
     {
       "src": "photos/5078-01.jpg",
       "alt": "Garment 5078, photograph 1"
+    },
+    {
+      "src": "photos/5078-09.jpg",
+      "alt": "Garment 5078, photograph 9"
+    },
+    {
+      "src": "photos/5078-07.jpg",
+      "alt": "Garment 5078, photograph 7"
+    },
+    {
+      "src": "photos/5078-11.jpg",
+      "alt": "Garment 5078, photograph 11"
     },
     {
       "src": "photos/5078-02.jpg",
@@ -401,24 +413,12 @@ window.OBJECT_PHOTOS = {
       "alt": "Garment 5078, photograph 6"
     },
     {
-      "src": "photos/5078-07.jpg",
-      "alt": "Garment 5078, photograph 7"
-    },
-    {
       "src": "photos/5078-08.jpg",
       "alt": "Garment 5078, photograph 8"
     },
     {
-      "src": "photos/5078-09.jpg",
-      "alt": "Garment 5078, photograph 9"
-    },
-    {
       "src": "photos/5078-10.jpg",
       "alt": "Garment 5078, photograph 10"
-    },
-    {
-      "src": "photos/5078-11.jpg",
-      "alt": "Garment 5078, photograph 11"
     },
     {
       "src": "photos/5078-12.jpg",
@@ -435,20 +435,12 @@ window.OBJECT_PHOTOS = {
       "alt": "Garment 894, photograph 1"
     },
     {
-      "src": "photos/894-02.jpg",
-      "alt": "Garment 894, photograph 2"
-    },
-    {
-      "src": "photos/894-03.jpg",
-      "alt": "Garment 894, photograph 3"
+      "src": "photos/894-05.jpg",
+      "alt": "Garment 894, photograph 5"
     },
     {
       "src": "photos/894-04.jpg",
       "alt": "Garment 894, photograph 4"
-    },
-    {
-      "src": "photos/894-05.jpg",
-      "alt": "Garment 894, photograph 5"
     },
     {
       "src": "photos/894-06.jpg",
@@ -457,6 +449,14 @@ window.OBJECT_PHOTOS = {
     {
       "src": "photos/894-07.jpg",
       "alt": "Garment 894, photograph 7"
+    },
+    {
+      "src": "photos/894-02.jpg",
+      "alt": "Garment 894, photograph 2"
+    },
+    {
+      "src": "photos/894-03.jpg",
+      "alt": "Garment 894, photograph 3"
     },
     {
       "src": "photos/894-08.jpg",
