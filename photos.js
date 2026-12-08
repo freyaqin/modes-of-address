@@ -275,12 +275,12 @@ window.OBJECT_PHOTOS = {
   ],
   "2026.06.153ab": [
     {
-      "src": "photos/2026.06.153ab-06.jpg",
-      "alt": "Garment 2026.06.153ab, photograph 6"
-    },
-    {
       "src": "photos/2026.06.153ab-07.jpg",
       "alt": "Garment 2026.06.153ab, photograph 7"
+    },
+    {
+      "src": "photos/2026.06.153ab-06.jpg",
+      "alt": "Garment 2026.06.153ab, photograph 6"
     },
     {
       "src": "photos/2026.06.153ab-03.jpg",

@@ -30,7 +30,35 @@ function objectGallery(o) {
 }
 function card(o) {
  const makers = [...new Set(o.items.map(i=>i.maker).filter(Boolean))].join(' / ');
- return `<a class="card" href="${objectLink(o)}">${photosFor(o).length ? `<div class="card-image"><img class="object-photo" src="${esc(photosFor(o)[0].src)}" alt="${esc(o.title)}" loading="lazy"></div>` : imagePlaceholder(o)}<p class="eyebrow">${esc(themeFor(o.theme).name)}${o.items.length > 1 ? ' · Shared label' : ''}</p><h3>${esc(o.title)}<span aria-hidden="true">↗</span></h3><p>${esc(makers || idsFor(o))}</p></a>`;
+ const photos=photosFor(o), shared=o.items.length>1 && photos.length>1;
+ const picture=photos.length ? `<div class="card-image"><img class="object-photo" src="${esc(photos[0].src)}" alt="${esc(photos[0].alt)}" loading="lazy"></div>` : imagePlaceholder(o);
+ const copy=`<p class="eyebrow">${esc(themeFor(o.theme).name)}${o.items.length>1?' · Shared label':''}</p><h3>${esc(o.title)}<span aria-hidden="true">↗</span></h3><p>${esc(makers || idsFor(o))}</p>`;
+ if(!shared)return `<a class="card" href="${objectLink(o)}">${picture}${copy}</a>`;
+ return `<article class="card preview-card" data-preview="${o.id}"><div class="preview-media"><a href="${objectLink(o)}" aria-label="View ${esc(o.title)}">${picture}</a><div class="preview-controls" role="group" aria-label="Preview photographs for ${esc(o.title)}"><button type="button" data-preview-step="-1" aria-label="Previous photograph">←</button><span class="preview-count">1 / ${photos.length}</span><button type="button" data-preview-step="1" aria-label="Next photograph">→</button></div></div><a href="${objectLink(o)}">${copy}</a></article>`;
+}
+let previewCleanup=()=>{};
+function bindCardPreviews(){
+ previewCleanup();
+ const stops=[];
+ document.querySelectorAll('[data-preview]').forEach(card=>{
+  const photos=photosFor(objects.find(o=>o.id===card.dataset.preview));
+  let index=0,timer;
+  const stop=()=>{clearInterval(timer);timer=null};
+  const show=step=>{
+   index=(index+step+photos.length)%photos.length;
+   const image=card.querySelector('.object-photo');image.src=photos[index].src;image.alt=photos[index].alt;
+   card.querySelector('.preview-count').textContent=`${index+1} / ${photos.length}`;
+  };
+  card.querySelectorAll('[data-preview-step]').forEach(button=>button.onclick=()=>{stop();show(Number(button.dataset.previewStep))});
+  card.onpointerenter=event=>{
+   if(event.pointerType!=='mouse'||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+   stop();timer=setInterval(()=>show(1),1500);
+  };
+  card.onpointerleave=stop;
+  card.onfocusin=stop;
+  stops.push(stop);
+ });
+ previewCleanup=()=>stops.forEach(stop=>stop());
 }
 function themeCards() {
  return themes.map((t,i)=>`<a class="card" href="#/themes/${t.id}"><div class="card-image theme-image">${stageImage(i)}</div><p class="eyebrow">Case 0${i+1} · ${objects.filter(o=>o.theme===t.id).length} garment stories</p><h3>${t.name}<span aria-hidden="true">↗</span></h3><p>${t.subtitle}</p><p class="image-credit">${esc(stageImages[i].credit)}</p></a>`).join('');
@@ -50,6 +78,7 @@ function inventory() {
   const q=document.querySelector('input').value.trim().toLocaleLowerCase();
   const results=objects.filter(o=>(filter==='all'||o.theme===filter)&&[o.title,themeFor(o.theme).name,...o.items.flatMap(i=>[i.id,i.title,i.maker,i.wearer])].join(' ').toLocaleLowerCase().includes(q));
   document.querySelector('#inventory').innerHTML=results.map(card).join('')||'<p class="empty">No garments match your search. Try another name or accession number.</p>';
+  bindCardPreviews();
   document.querySelector('#count').textContent=`${results.length} garment ${results.length===1?'story':'stories'} · ${results.reduce((n,o)=>n+o.items.length,0)} garment records`;
  }
  document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});update()});
@@ -95,6 +124,7 @@ function route() {
  else if(page==='object'){title=objectPage(parts[1])}
  else if(page==='about'){about();title='About'}
  else{location.replace('#/');return}
+ bindCardPreviews();
  setActive(page==='object'?'objects':page);document.title=title+' — Modes of Address';window.scrollTo(0,0);
 }
 function setActive(page){document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav===page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}
