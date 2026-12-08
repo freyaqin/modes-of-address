@@ -33,7 +33,7 @@ window.EXHIBITION = {
       "label": [
         "Displayed open, inside facing out, this corset reads almost as a pattern. The panels lie flat, rows of stitching running across them in even lines. Although exhibited flat, the corset was made to fit around the three-dimensional form. The boning shows how the corset shaped that body. Strips of whalebone are sewn into narrow channels, some running up and down and others at an angle. A stamp inside reads “Vraie Baleine Garantie,” French for “genuine whalebone guaranteed.” Each strip was placed to control a part of the body: to pull the waist in, push the chest up, and keep the back straight. A metal busk, a stiff front closure, held the front flat. This structure was set before the dress was made. In the 1870s and 1880s, dressmakers fitted bodices over the corset, not the natural body. The outline of a woman’s clothing began with her corset. Here, that outline was decided by a manufacturer. The Pansy Corset Co., located at 903 Broadway in New York, was one of the firms that turned corset making into an industry. This corset was meant to give the body a fixed shape for dresses to fit over. Its plan can still be read on its surface: the boning channels show where the body meant to narrow, lift, and straighten, and the stamps inside record who made it."
       ],
-      "author": "Jillian Walker",
+      "author": "Jillian Grace Walker",
       "items": [
         {
           "id": "2007.20.001",
@@ -53,7 +53,7 @@ window.EXHIBITION = {
       "label": [
         "During the late nineteenth century, fashionable silhouettes were shaped by structural undergarments rather than the body's natural proportions. The black cotton sateen corset structured the torso and defined the waist through its lacing, boning, and rigid front closure, known as a busk. An interior stamp identifies the patented “Cork Steel Protector,” designed to protect the fabric from the metal busk and improve comfort while maintaining the corset's structure. The cloth and wire crinoline, from approximately 1870 to 1890, provides support beneath the skirt, creating volume and allowing it to maintain a shape that fabric alone could not achieve. The accompanying black dress was designed to be worn over a body already shaped by these structures, accommodating and emphasizing the silhouette created by the undergarments. Together, these garments demonstrate how women's bodies were expected to conform to particular proportions and fashionable ideals. Whether restricting the waist with a corset or extending the silhouette with a crinoline, what was considered beautiful and fashionable was not necessarily natural but constructed through clothing. The finished dress concealed these structures, revealing how the intended appearance of the body was established before the outer garment was even worn."
       ],
-      "author": "Nicolette DiSano",
+      "author": "Nicolette Rose DiSano",
       "items": [
         {
           "id": "2007.03.027",
@@ -101,7 +101,7 @@ window.EXHIBITION = {
       "label": [
         "This black silk moire knotted infanta gown, a part of the Ralph Rucci Fall/Winter 2002 Haute Couture collection highlights how the seemingly rudimentary decision of picking a textile is the earliest and most consequential acts of design. This garment features a velvet bodice with a moire skirt. The moire technique is a traditional method of mechanical finishing on a textile which creates a distinctive watered pattern. Moire creates a visual depth, a purposeful decoration that alters the textile and the way it behaves in response to light and movement. Choosing this technique created a skirt that performed a rhythmic melody, as the pattern shifted within the light as the garment danced alongside the wearer. Choosing a deep crushed velvet for the bodice of the dress crafts a tale of juxtaposition; the deliberate contrast between the two fabrics speaks to a battle between light and dark as the velvet absorbs light and grounds the garment in darkness while the moire reflects it. A visual dialogue between silence and sound and stagnance and liveliness. Choosing a fabric is one of the first decisions a designer makes, a choice that informs any decision to cut, sew or drape. For Rucci especially, his material selection was not merely aesthetic, as he believed fabric has its own language which determined how a garment will exist. A sketch cannot be drawn to fruition, an intention cannot be sewn and a garment cannot move the way we want it to without the right textile."
       ],
-      "author": "Mayanka Karunagaran",
+      "author": "Mayanka Olena Karunagaran",
       "items": [
         {
           "id": "2026.06.041",
@@ -122,7 +122,7 @@ window.EXHIBITION = {
       "label": [
         "In Ralph Rucci’s Fall/Winter 2008 dress, the line between construction and ornament begins to disappear. An asymmetrical zipper runs across the body, continuing into the seam of the skirt as though the act of fastening the dress has become part of its drawing. What might otherwise be hidden is brought to the surface, allowing the garment’s construction to speak for itself. Made from wool jersey, the dress has no boning or internal framework to dictate its form. Instead, its shape is found in the tension of its seams, the pull of its zipper, and the knots that gather at the back. These small gestures give direction to a fabric that would otherwise fall freely and reflects Ralph Rucci’s larger design philosophy where the art of construction lies at the heart of a garment, and the cut of the fabric follows the natural contours and movements of the body. The dress is held together not by a structure concealed beneath its surface, but by the very lines that define it. There is something quietly deliberate about this: Rucci allows the making of the garment to remain visible, as though its construction were still unfolding across the body. The dress becomes both the realization of an idea and a record of how that idea was brought into being."
       ],
-      "author": "Margaret Tsai",
+      "author": "Margaret Pei-Ru Tsai",
       "items": [
         {
           "id": "2026.06.201",
@@ -144,7 +144,7 @@ window.EXHIBITION = {
         "This wedding suit is the work of a tailoring firm, James A. Clark & Son of New York, and its smooth finish is the evidence of careful, meticulous labor. Unlike dressmaking, which typically works with the natural drape of lighter fabric, tailoring builds structure into the cloth itself. Fine wool broadcloth is dense and smooth, and it will not hold a shape on its own. Steam softens its fibers, pressing sets them, and the tailor manipulates the fabric until it takes on the contour of the body. Hidden interfacing gives the coat and trousers their firm shape. Most of this painstaking labor is invisible by design, but the suit’s clean finishing is a testament to the intense labor.",
         "Some of the labor does remain in view through the added details. On the tailcoat, the velvet collar changes the surface from matte wool to soft pile, and it must be cut and set carefully to lie cleanly. The edges are finished with silk soutache braid, a narrow cord guided into curves and stitched down along a planned line. Each of these details were a design decision, adding to hours of meticulous craftsmanship to match the importance of the occasion: a wedding."
       ],
-      "author": "Eliot Lee",
+      "author": "Eliot Youngmin Lee",
       "items": [
         {
           "id": "5078",
@@ -163,7 +163,7 @@ window.EXHIBITION = {
         "Unlike tailoring, which builds structure into cloth through steam and pressing, dressmaking shapes lighter fabric through construction as seen through this turquoise taffeta dress. Taffeta is crisp but thin, and it will not hold a fitted shape on its own. Many seams divide the fabric to follow the body’s curves, and boning stiffens the bodice and keeps its structure. Here, the labor is made visible because the dress is displayed inside out. Look for the boning set into narrow fabric casings, the darts stitched to take in fullness at the curves of the body, and the seam allowances left inside each seam. Look also for hand stitching, where the maker finished edges by needle. Each of these actions enable a fabric such as taffeta to fit to a body.",
         "A note on the dress's color: The dress was originally turquoise. For this exhibition, it was dyed black to match the look of the rest of the case. The change was performed purely for aesthetic reasons."
       ],
-      "author": "Eliot Lee",
+      "author": "Eliot Youngmin Lee",
       "items": [
         {
           "id": "2977",
@@ -180,7 +180,7 @@ window.EXHIBITION = {
       "label": [
         "Before becoming the skilled tailor or a master in the atelier, the hand must be trained. At Cornell, the College of Human Ecology has provided such training for over a century. By 1915, Beulah Blackmore was hired as the first fulltime instructor dedicated to clothing studies. This dinner dress was made under her direction in the 1930s in the Costume Shop. Note the detail: a variety of sewing techniques are used to create delicate rolled hems, textured shirring, and various attachments of the flowy layers of chiffon. The hand at work must have a keen awareness of the material, knowing that each decision and each stitch makes a big impact on the way the final garment will look.  The tradition of making at Cornell continues today with the Cornell Fashion Collective and the availability of courses such as FSAD 1450: Introduction to Fashion Design. Pieces of a construction notebook from the latter can be seen in the case behind you."
       ],
-      "author": "Reaghan Doppelt",
+      "author": "Reaghan Nicole Doppelt",
       "items": [
         {
           "id": "894",
@@ -252,7 +252,7 @@ window.EXHIBITION = {
       "label": [
         "An 1860s black silk dress with bishop sleeves, lived and breathed with Elizabeth Ann Sornberg Coe, Elizabeth was married to Ezra Coe, established in Genesee County, New York, they grew their family and expanded on their farmland for decades. The Coe family were simple and rural and helped to establish the farming community of Pavilion, prior to the town’s founding, in 1841. Along the bust of the bodice, all six darts had been let out the garment, as Elizabeth had several children. The garment was able to see a wearer in varying stages of pregnancy and motherhood, similarly the dress had many alterations that enabled a woman to stay uplifted within a body that continuously changed. Inspecting closely at the dress’ stitch patterns, it’s indicated that the dress was handsewn, most likely by Elizabeth or a family member. The dress was passed down 4 generations, to the donor Evelyn Call Brumsted, calling on the second stitch type stemming from a sewing machine, drawing on Elizabeth and Coe family heritage of every wearer that had to alter the dress form. The evolution of the garment and time of wear, across generations, highlights the importance of how a garment can diversity between wearers, yet still hold a deep interpersonal connection that stands the test of time."
       ],
-      "author": "Marley Bucher",
+      "author": "Marley Katlyn Bucher",
       "items": [
         {
           "id": "1995.01.006",
@@ -272,7 +272,7 @@ window.EXHIBITION = {
         "Minnie Maddern Fiske was a prominent American actress known for her dramatic performances and theatrical career during the late nineteenth and early twentieth centuries. This 1925 dress worn by Fiske is a sleeveless, waistless black satin garment covered in panels of beaded black net, joined at the shoulders and waist with decorative jet ornaments. As an actress, Fiske's clothing may have contributed to her public identity, and this particular dress suggests a sophisticated evening appearance, although its specific use has not been documented. While",
         "the dress is not identified as a theatrical costume, it raises questions about the distinction between clothing worn for performance and clothing worn in her personal life, and how that line may have blurred for someone whose life revolved around the stage. Fiske's dress eventually entered the possession of the Treman family, a prominent Ithaca family with close ties to Cornell University and connections to the performing arts. Preserved by the family before entering Cornell's collection, the dress took on new meaning as a historical object. Its significance lies not only in its appearance, but also in its connection to Fiske's life, public identity, and the people who preserved her clothing."
       ],
-      "author": "Nicolette DiSano",
+      "author": "Nicolette Rose DiSano",
       "items": [
         {
           "id": "856",
@@ -291,7 +291,7 @@ window.EXHIBITION = {
         "Meredith Levithan wore this crochet dress to her sister Nancy Greenspan’s wedding. Designed by their mother, Mimi Pearce, it connected a family celebration to a garment created within the family.",
         "The object notes record a small tear beneath the left armhole, scattered frayed threads, and small tears in the net lining. These traces of use remain part of the dress’s story. Donated by Meredith’s daughter, the garment passed through three generations: designed by a mother, worn by her daughter, and kept by her granddaughter."
       ],
-      "author": "Bridget Gustafson",
+      "author": "Bridget Bozena Gustafson",
       "items": [
         {
           "id": "2021.30.003",
@@ -307,7 +307,7 @@ window.EXHIBITION = {
   ],
   "roles": [
     {
-      "name": "Margaret Tsai",
+      "name": "Margaret Pei-Ru Tsai",
       "title": "Chief Curator",
       "description": "Guides the overall argument, object relationships, and shared curatorial direction."
     },
@@ -322,42 +322,42 @@ window.EXHIBITION = {
       "description": "Develops publicity captions and promotional drafts, and completes outreach, credit checks, and revisions."
     },
     {
-      "name": "Mayanka Karunagaran",
+      "name": "Mayanka Olena Karunagaran",
       "title": "Curatorial Synthesis + Exhibition Design Lead",
       "description": "Connects objects, narrative sequence, and placement through the interpretive design brief."
     },
     {
-      "name": "Marley Bucher",
+      "name": "Marley Katlyn Bucher",
       "title": "Spatial + Graphic Design Coordinator",
       "description": "Develops measured plans, digital mockups, visual templates, and prototypes with attention to readability and circulation."
     },
     {
-      "name": "Jillian Walker",
+      "name": "Jillian Grace Walker",
       "title": "Project Management + Installation Oversight",
       "description": "Coordinates the master schedule, decision log, cross-team dependencies, budget checks, and overall installation."
     },
     {
-      "name": "Nicolette DiSano",
+      "name": "Nicolette Rose DiSano",
       "title": "Budget, Procurement + Event Logistics",
       "description": "Tracks supplies, costs, orders, and receipts, and prepares opening materials."
     },
     {
-      "name": "Reaghan Doppelt",
+      "name": "Reaghan Nicole Doppelt",
       "title": "Installation and Collections Coordination Lead",
       "description": "Maintains the object and mount tracker and coordinates the detailed installation sequence."
     },
     {
-      "name": "Alejandro Vrdoljak",
+      "name": "Angelo Vrdoljak",
       "title": "Installation + Research",
       "description": "Develops an assigned case or zone from research through placement and installation readiness."
     },
     {
-      "name": "Bridget Gustafson",
+      "name": "Bridget Bozena Gustafson",
       "title": "Collections + Mounting",
       "description": "Prepares display notes, supports, and dressing plans, and helps pilot a visitor-response prompt."
     },
     {
-      "name": "Eliot Lee",
+      "name": "Eliot Youngmin Lee",
       "title": "Mounting + Object Preparation",
       "description": "Completes object preparation and checklists, contributes installation sequencing, and helps document garment details."
     },

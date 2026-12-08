@@ -27,3 +27,9 @@
 .title-film{position:relative;width:100%;aspect-ratio:600/260;overflow:hidden}
 .title-film video{display:block;width:100%;height:100%;object-fit:contain}
 #title-motion{display:block;margin:0 0 0 auto;border:0;border-bottom:1px solid #777;background:transparent;color:#625e57;font:11px Arial,sans-serif;padding:6px 0}
+
+/* Draw arrows as lines so mobile platforms cannot substitute emoji glyphs. */
+.thin-arrow{display:inline-block;position:relative;width:20px!important;height:20px;flex:0 0 20px;vertical-align:middle;font-size:inherit!important}
+.thin-arrow::before{content:"";position:absolute;left:2px;top:9px;width:16px;border-top:1px solid currentColor}
+.thin-arrow::after{content:"";position:absolute;right:2px;top:5px;width:8px;height:8px;border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg)}
+.arrow-ne{transform:rotate(-45deg)}.arrow-left{transform:rotate(180deg)}.arrow-down{transform:rotate(90deg)}
