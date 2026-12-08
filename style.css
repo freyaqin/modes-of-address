@@ -20,3 +20,12 @@
 .preview-controls button:hover{background:#e3ded5}
 .preview-controls button:focus-visible{outline:2px solid #242321;outline-offset:0}
 .preview-card>a{display:block}
+
+/* Keep the homepage stages in one responsive frame; cards retain the full sketch. */
+.drawing-panel #drawing{height:auto;aspect-ratio:1/1}
+#drawing .stage-0>img{object-fit:cover;padding:0;object-position:center}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.animated-title{width:100%;margin:0 0 28px;background:#000;position:relative}
+.title-film{position:relative;width:100%;aspect-ratio:1.9;overflow:hidden}
+.title-film video{position:absolute;width:285%;height:285%;max-width:none;left:-92.5%;top:-92.5%;object-fit:contain}
+#title-motion{display:block;margin:0 14px 12px auto;border:0;border-bottom:1px solid #777;background:transparent;color:#ccc;font:11px Arial,sans-serif;padding:6px 0}

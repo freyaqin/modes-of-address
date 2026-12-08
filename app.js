@@ -28,9 +28,14 @@ function objectGallery(o) {
  if(!photos.length)return o.items.map(i=>`<figure>${imagePlaceholder(o,i)}<figcaption>${esc(i.title)}</figcaption></figure>`).join('');
  return `<div class="gallery"><figure><a id="full-photo" href="${esc(photos[0].src)}" target="_blank" rel="noopener"><img id="gallery-photo" src="${esc(photos[0].src)}" alt="${esc(photos[0].alt)}"></a><figcaption id="photo-caption">Photograph 1 of ${photos.length} · Select the image to view full size</figcaption></figure><div class="photo-thumbs" aria-label="Garment photographs">${photos.map((p,i)=>`<button type="button" data-photo="${i}" aria-label="View ${esc(p.alt)}" aria-pressed="${i===0}"><img src="${esc(p.src)}" alt="" loading="lazy"></button>`).join('')}</div></div>`;
 }
+const previewPhotosFor = o => {
+ const photos=photosFor(o);
+ const fronts={'rucci-embroidery-and-suspension':[0,7],'corset-crinoline-and-dress':[0,8,9]}[o.id];
+ return fronts ? fronts.map(index=>photos[index]).filter(Boolean) : photos;
+};
 function card(o) {
  const makers = [...new Set(o.items.map(i=>i.maker).filter(Boolean))].join(' / ');
- const photos=photosFor(o), shared=o.items.length>1 && photos.length>1;
+ const photos=previewPhotosFor(o), shared=o.items.length>1 && photos.length>1;
  const picture=photos.length ? `<div class="card-image"><img class="object-photo" src="${esc(photos[0].src)}" alt="${esc(photos[0].alt)}" loading="lazy"></div>` : imagePlaceholder(o);
  const copy=`<p class="eyebrow">${esc(themeFor(o.theme).name)}${o.items.length>1?' · Shared label':''}</p><h3>${esc(o.title)}<span aria-hidden="true">↗</span></h3><p>${esc(makers || idsFor(o))}</p>`;
  if(!shared)return `<a class="card" href="${objectLink(o)}">${picture}${copy}</a>`;
@@ -41,7 +46,7 @@ function bindCardPreviews(){
  previewCleanup();
  const stops=[];
  document.querySelectorAll('[data-preview]').forEach(card=>{
-  const photos=photosFor(objects.find(o=>o.id===card.dataset.preview));
+  const photos=previewPhotosFor(objects.find(o=>o.id===card.dataset.preview));
   let index=0,timer;
   const stop=()=>{clearInterval(timer);timer=null};
   const show=step=>{
@@ -64,7 +69,12 @@ function themeCards() {
  return themes.map((t,i)=>`<a class="card" href="#/themes/${t.id}"><div class="card-image theme-image">${stageImage(i)}</div><p class="eyebrow">Case 0${i+1} · ${objects.filter(o=>o.theme===t.id).length} garment stories</p><h3>${t.name}<span aria-hidden="true">↗</span></h3><p>${t.subtitle}</p><p class="image-credit">${esc(stageImages[i].credit)}</p></a>`).join('');
 }
 function home() {
- main.innerHTML = `<section class="hero"><div class="hero-copy"><p class="eyebrow">An exhibition in three stages</p><h1>Modes of<br>Address</h1><p>When, then, is a garment<br>ever finished?</p><a class="outline" href="#overview">Explore the exhibition <span>↓</span></a></div><div class="drawing-panel"><div class="drawing-meta"><span>From idea to garment</span><span>Ralph Rucci</span></div><div id="drawing" style="width:100%">${stageImage(0)}</div><div class="steps" aria-label="Garment stages">${stageImages.map(image=>image.title).map((s,i)=>`<button data-stage="${i}" aria-pressed="${i===0}"><small>0${i+1} / ${themes[i].name}</small>${s}</button>`).join('')}</div><p class="stage-caption">Select a stage to explore intention, making, and wear.</p><p id="stage-credit" class="image-credit" aria-live="polite">${stageCredit(0)}</p></div></section><section id="overview" class="section intro"><div><p class="eyebrow">The exhibition</p><h2>A thread<br>left loose.</h2><p class="intro-caption">Intention / Making / Wear</p></div><div class="prose">${paragraphs(intro)}</div></section><section class="section"><div class="section-head"><h2>Three modes of address.</h2><a class="text-link" href="#/themes">Explore themes ↗</a></div><div class="grid">${themeCards()}</div></section>`;
+ main.innerHTML = `<section class="hero"><div class="hero-copy"><p class="eyebrow">An exhibition in three stages</p><div class="animated-title"><h1 class="sr-only">Modes of Address</h1><div class="title-film"><video id="title-animation" muted loop playsinline preload="auto" poster="photos/title-poster.png" aria-hidden="true"><source src="photos/title-animation.mp4" type="video/mp4"></video></div><button type="button" id="title-motion" aria-label="Play title animation">Play animation</button></div><p>When, then, is a garment<br>ever finished?</p><a class="outline" href="#overview">Explore the exhibition <span>↓</span></a></div><div class="drawing-panel"><div class="drawing-meta"><span>From idea to garment</span><span>Ralph Rucci</span></div><div id="drawing" style="width:100%">${stageImage(0)}</div><div class="steps" aria-label="Garment stages">${stageImages.map(image=>image.title).map((s,i)=>`<button data-stage="${i}" aria-pressed="${i===0}"><small>0${i+1} / ${themes[i].name}</small>${s}</button>`).join('')}</div><p class="stage-caption">Select a stage to explore intention, making, and wear.</p><p id="stage-credit" class="image-credit" aria-live="polite">${stageCredit(0)}</p></div></section><section id="overview" class="section intro"><div><p class="eyebrow">The exhibition</p><h2>A thread<br>left loose.</h2><p class="intro-caption">Intention / Making / Wear</p></div><div class="prose">${paragraphs(intro)}</div></section><section class="section"><div class="section-head"><h2>Three modes of address.</h2><a class="text-link" href="#/themes">Explore themes ↗</a></div><div class="grid">${themeCards()}</div></section>`;
+ const video=document.querySelector('#title-animation'), motion=document.querySelector('#title-motion');
+ const syncMotion=()=>{motion.textContent=video.paused?'Play animation':'Pause animation';motion.setAttribute('aria-label',motion.textContent)};
+ video.onplay=syncMotion;video.onpause=syncMotion;
+ motion.onclick=()=>{if(video.paused)video.play().catch(syncMotion);else video.pause()};
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)video.play().catch(syncMotion);
  document.querySelectorAll('[data-stage]').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('[data-stage]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
   document.querySelector('#drawing').innerHTML=stageImage(+b.dataset.stage);
