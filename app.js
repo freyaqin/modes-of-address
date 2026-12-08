@@ -1,6 +1,18 @@
 const main = document.querySelector('main');
 const {intro, themes, objects, roles} = window.EXHIBITION;
-function drawing(stage=0,id=''){return `<svg viewBox="0 0 400 480" role="img" aria-label="Placeholder garment illustration: ${['design sketch','muslin toile','finished garment'][stage]}"><defs><linearGradient id="fabric${id}" x1="0" x2="1"><stop stop-color="#262522"/><stop offset=".45" stop-color="#68655e"/><stop offset=".65" stop-color="#302e2b"/><stop offset="1" stop-color="#171715"/></linearGradient></defs><g stroke="#a29b8e" stroke-width=".6" opacity=".5"><path d="M200 22V455M78 170H323M50 430H350" stroke-dasharray="4 5"/><ellipse cx="200" cy="442" rx="112" ry="7" fill="#b9b2a7" stroke="none"/></g><g fill="none" stroke="#59564e" stroke-width="1.2"><path d="M178 47Q200 33 222 47L221 67 253 84 237 155 226 187 305 418Q200 452 95 418L174 187 163 155 147 84 179 67Z" class="garment" fill="${stage===0?'none':stage===1?'#eae3d4':`url(#fabric${id})`}"/><path d="M178 47Q183 93 200 97Q217 93 222 47M147 84Q169 111 174 187Q200 197 226 187Q231 111 253 84" stroke="${stage===2?'#aaa293':'#59564e'}"/><g class="seams" stroke="${stage===2?'#a39b8b':'#827c6f'}" stroke-dasharray="${stage===1?'4 4':'none'}"><path d="M200 98V433M182 191Q174 291 143 427M218 191Q226 291 257 427M174 187Q154 295 111 419M226 187Q246 295 289 419"/></g>${stage===0?'<g opacity=".5"><path d="M142 81L171 188 89 420M258 81L230 189 310 421M156 91L176 154M164 98L180 150M171 107L185 147M128 359L156 302M137 380L162 324M149 399L168 349"/><path d="M255 119L329 102M229 189L333 199M110 386L55 363"/></g>':''}${stage===1?'<g fill="#59564e"><circle cx="200" cy="120" r="2"/><circle cx="200" cy="143" r="2"/><circle cx="200" cy="166" r="2"/></g>':''}</g></svg>`}
+const stageImages = [
+ {src:'photos/stage-sketch.jpg', title:'Design sketch', alt:'Ralph Rucci design sheet with sketch number 24081', credit:'Ralph Rucci, sketch #24081 (sheet also includes #24082).'},
+ {src:'photos/stage-making.jpg', title:'The making', alt:'Hands stitching fabric in the Ralph Rucci workroom', credit:'Rucci, Ralph. Autobiography of a Fashion Designer: Ralph Rucci (Spring 2011 / Fall 2011). New York: Bauer and Dean Publishers, 2011.', url:'https://baueranddean.com/product/ralph-rucci-autobiography-of-a-fashion-designer/'},
+ {src:'photos/stage-detail.jpg', title:'Garment detail', alt:'Embroidered neckline detail of Ralph Rucci garment 2026.06.153ab', credit:'Ralph Rucci, garment detail. CF+TC, 2026.06.153ab.'}
+];
+function stageImage(index) {
+ const image=stageImages[index];
+ return `<div class="stage-image stage-${index}"><img src="${image.src}" alt="${esc(image.alt)}"><span class="image-grain" aria-hidden="true"></span></div>`;
+}
+function stageCredit(index) {
+ const image=stageImages[index];
+ return image.url ? `<a href="${image.url}" target="_blank" rel="noopener">${esc(image.credit)}</a>` : esc(image.credit);
+}
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const paragraphs = values => values.map(p => `<p>${esc(p)}</p>`).join('');
 const themeFor = id => themes.find(t => t.id === id);
@@ -21,13 +33,14 @@ function card(o) {
  return `<a class="card" href="${objectLink(o)}">${photosFor(o).length ? `<div class="card-image"><img class="object-photo" src="${esc(photosFor(o)[0].src)}" alt="${esc(o.title)}" loading="lazy"></div>` : imagePlaceholder(o)}<p class="eyebrow">${esc(themeFor(o.theme).name)}${o.items.length > 1 ? ' · Shared label' : ''}</p><h3>${esc(o.title)}<span aria-hidden="true">↗</span></h3><p>${esc(makers || idsFor(o))}</p></a>`;
 }
 function themeCards() {
- return themes.map((t,i)=>`<a class="card" href="#/themes/${t.id}"><div class="card-image">${drawing(i,'theme'+i)}<span class="placeholder-label">Illustrative study</span></div><p class="eyebrow">Case 0${i+1} · ${objects.filter(o=>o.theme===t.id).length} garment stories</p><h3>${t.name}<span aria-hidden="true">↗</span></h3><p>${t.subtitle}</p></a>`).join('');
+ return themes.map((t,i)=>`<a class="card" href="#/themes/${t.id}"><div class="card-image theme-image">${stageImage(i)}</div><p class="eyebrow">Case 0${i+1} · ${objects.filter(o=>o.theme===t.id).length} garment stories</p><h3>${t.name}<span aria-hidden="true">↗</span></h3><p>${t.subtitle}</p><p class="image-credit">${esc(stageImages[i].credit)}</p></a>`).join('');
 }
 function home() {
- main.innerHTML = `<section class="hero"><div class="hero-copy"><p class="eyebrow">An exhibition in three stages</p><h1>Modes of<br>Address</h1><p>When, then, is a garment<br>ever finished?</p><a class="outline" href="#overview">Explore the exhibition <span>↓</span></a></div><div class="drawing-panel"><div class="drawing-meta"><span>One garment, three stages</span><span>Illustrative study</span></div><div id="drawing" style="width:100%">${drawing(0,'hero')}</div><div class="steps" aria-label="Garment stages">${['Design sketch','Muslin toile','Final garment'].map((s,i)=>`<button data-stage="${i}" aria-pressed="${i===0}"><small>0${i+1} / ${themes[i].name}</small>${s}</button>`).join('')}</div><p class="stage-caption">Select a stage to follow the garment’s transformation.</p></div></section><section id="overview" class="section intro"><div><p class="eyebrow">The exhibition</p><h2>A thread<br>left loose.</h2><p class="intro-caption">Intention / Making / Wear</p></div><div class="prose">${paragraphs(intro)}</div></section><section class="section"><div class="section-head"><h2>Three modes of address.</h2><a class="text-link" href="#/themes">Explore themes ↗</a></div><div class="grid">${themeCards()}</div></section>`;
+ main.innerHTML = `<section class="hero"><div class="hero-copy"><p class="eyebrow">An exhibition in three stages</p><h1>Modes of<br>Address</h1><p>When, then, is a garment<br>ever finished?</p><a class="outline" href="#overview">Explore the exhibition <span>↓</span></a></div><div class="drawing-panel"><div class="drawing-meta"><span>From idea to garment</span><span>Ralph Rucci</span></div><div id="drawing" style="width:100%">${stageImage(0)}</div><div class="steps" aria-label="Garment stages">${stageImages.map(image=>image.title).map((s,i)=>`<button data-stage="${i}" aria-pressed="${i===0}"><small>0${i+1} / ${themes[i].name}</small>${s}</button>`).join('')}</div><p class="stage-caption">Select a stage to explore intention, making, and wear.</p><p id="stage-credit" class="image-credit" aria-live="polite">${stageCredit(0)}</p></div></section><section id="overview" class="section intro"><div><p class="eyebrow">The exhibition</p><h2>A thread<br>left loose.</h2><p class="intro-caption">Intention / Making / Wear</p></div><div class="prose">${paragraphs(intro)}</div></section><section class="section"><div class="section-head"><h2>Three modes of address.</h2><a class="text-link" href="#/themes">Explore themes ↗</a></div><div class="grid">${themeCards()}</div></section>`;
  document.querySelectorAll('[data-stage]').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('[data-stage]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
-  document.querySelector('#drawing').innerHTML=drawing(+b.dataset.stage,'hero');
+  document.querySelector('#drawing').innerHTML=stageImage(+b.dataset.stage);
+  document.querySelector('#stage-credit').innerHTML=stageCredit(+b.dataset.stage);
  });
 }
 function inventory() {
